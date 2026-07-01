@@ -1,0 +1,6 @@
+streamlit
+streamlit-echarts
+pandas
+numpy
+openpyxl
+xlsxwriter
