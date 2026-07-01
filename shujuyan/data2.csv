@@ -1,0 +1,4 @@
+OrderID,OrderDate,CustomerID,ProductID,Quantity,UnitPrice,TotalSale,Region
+"ORD-5001","2024-06-29","C2196","P1022","10","132.48","1324.80","East"
+"ORD-5002","2023-07-04","C2444","P1006","6","114","684.00","North"
+"ORD-5003","2024-01-01","C2349","P1019","1","83.91","83.91","East"
